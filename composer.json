@@ -18,7 +18,7 @@
     "require": {
         "php": ">=8.4",
         "ext-mysqli": "*",
-        "sebastian/csv-parser": "^2.0"
+        "sebastian/csv-parser": "^2.0.1"
     },
     "config": {
         "platform": {
