@@ -43,7 +43,7 @@ jobs:
           persist-credentials: false
 
       - name: Install PHP
-        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
+        uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
         with:
           php-version: ${{ env.PHP_VERSION }}
           coverage: none
@@ -65,7 +65,7 @@ jobs:
           persist-credentials: false
 
       - name: Install PHP
-        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
+        uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
         with:
           php-version: ${{ env.PHP_VERSION }}
           coverage: none
@@ -99,7 +99,7 @@ jobs:
           persist-credentials: false
 
       - name: Install MySQL
-        uses: shogo82148/actions-setup-mysql@13a38f2af408e58a0c80168fc620a63a15357339 # v1.56.2
+        uses: shogo82148/actions-setup-mysql@e9b8c2c44bcbe63cf28905ab9fc8dd2ebb017abc # v1.57.0
         with:
           mysql-version: 9.0
 
@@ -107,7 +107,7 @@ jobs:
         run: mysql -u root < ./tests/fixture/schema.sql
 
       - name: Install PHP with extensions
-        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
+        uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
         with:
           php-version: ${{ matrix.php-version }}
           ini-values: memory_limit=-1, zend.assertions=1, error_reporting=-1, display_errors=On, display_startup_errors=On
@@ -149,7 +149,7 @@ jobs:
           persist-credentials: false
 
       - name: Install MySQL
-        uses: shogo82148/actions-setup-mysql@13a38f2af408e58a0c80168fc620a63a15357339 # v1.56.2
+        uses: shogo82148/actions-setup-mysql@e9b8c2c44bcbe63cf28905ab9fc8dd2ebb017abc # v1.57.0
         with:
           mysql-version: 9.0
 
@@ -157,7 +157,7 @@ jobs:
         run: mysql -u root < ./tests/fixture/schema.sql
 
       - name: Install PHP with extensions
-        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # 2.40.0
+        uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # 2.41.0
         with:
           php-version: ${{ env.PHP_VERSION }}
           ini-values: memory_limit=-1, zend.assertions=1, error_reporting=-1, display_errors=On, display_startup_errors=On
